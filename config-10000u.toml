@@ -1,0 +1,36 @@
+mode = "paper"
+symbols = ["BTC"]
+windows_minutes = [5]
+initial_cash = 10000.0
+trade_budget = 25.0
+market_budget = 25.0
+symbol_budget = 75.0
+total_budget = 75.0
+# Percentage of UTC day-opening equity and historical peak equity.
+max_daily_loss = 0.02
+max_drawdown = 0.05
+kill_switch = ".halt"
+
+# Uncalibrated research baseline. Update the label when comparing parameter sets.
+strategy_version = "btc5m-lognormal-v1"
+min_edge = 0.04
+uncertainty = 0.06
+probability_shrink = 0.8
+max_spread = 0.04
+depth_participation = 0.1
+slippage_buffer = 0.005
+min_seconds_to_end = 30
+max_book_age = 5
+max_price_age = 5
+max_mark_age = 30
+vol_lookback = 600
+min_price_points = 60
+min_price_span = 120
+max_price_gap = 10
+
+# Simulated order latency and subsequent quote-confirmation window, in seconds.
+execution_delay = 0.25
+confirmation_timeout = 4
+
+[openai]
+timeout = 20

@@ -1,0 +1,13 @@
+[
+  {
+    "market_id": "REPLACE_WITH_GAMMA_MARKET_ID",
+    "symbol": "BTC",
+    "source": "chainlink",
+    "feed": "spot",
+    "verified": false,
+    "window_start": 1793750400,
+    "known_at": 1793750401,
+    "price_to_beat": 100000.0,
+    "evidence": "替换为该市场实际 Price to Beat 的来源、采集方式及留存凭据；以上数值只是格式示例"
+  }
+]
